@@ -1,0 +1,16 @@
+componentName: axiom
+shortProductName: Axiom
+version: "1.0"
+strings:
+  productName: Axiom OS
+  shortProductName: Axiom
+  version: "1.0"
+  shortVersion: "1.0"
+  bootloaderEntryName: Axiom
+  productUrl: "https://axiom.example"
+  supportUrl: "https://axiom.example"
+images:
+  productLogo: "logo.png"
+  productIcon: "logo.png"
+  productWelcome: "welcome.png"
+slideshow: "show.qml"
