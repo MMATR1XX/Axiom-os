@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+[[ -f "$HOME/.config/axiom-firstrun" ]] || exit 0
+rm -f "$HOME/.config/axiom-firstrun"
+axiom-shell-apply
+systemctl --user enable --now axiom-pace
+notify-send "Axiom OS" "Desktop applied. Copy Lossless.dll to /usr/lib/lsfg-vk for 4x frame gen."
